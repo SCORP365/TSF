@@ -3,7 +3,7 @@
 На VPS с Ubuntu 24.04 LTS amd64 выполните **одну команду от root**:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/SCORP365/TSF/ebf398902b2c4a0468231943936a270e8aaa4329/install.sh -o /root/tsf-connect-install.sh && bash /root/tsf-connect-install.sh
+curl -fsSL https://raw.githubusercontent.com/SCORP365/TSF/a13abd0f05e465fa68fe9a805d1838e2fe641c8d/install.sh -o /root/tsf-connect-install.sh && bash /root/tsf-connect-install.sh
 ```
 
 Установщик:
