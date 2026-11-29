@@ -47,7 +47,7 @@ import urllib.request
 
 OWNER = "SCORP365"
 REPO = "TSF-Connect"
-REF = "work/manager-first-bootstrap"
+REF = "work/ispmanager-managed-sites-backups"
 CLIENT_ID = "Iv23liiXhUA7P0zNBVmn"
 API = "https://api.github.com"
 DEVICE_CODE_URL = "https://github.com/login/device/code"
