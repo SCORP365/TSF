@@ -7,7 +7,7 @@ TMP="$(mktemp /var/tmp/tsf-connect-manager-bootstrap.XXXXXX)"
 trap 'rm -f -- "$TMP"' EXIT
 python3 - "$TMP" <<'PY'
 import pathlib, sys, urllib.request
-url = "https://raw.githubusercontent.com/SCORP365/TSF/main/install-manager.sh"
+url = "https://raw.githubusercontent.com/SCORP365/TSF/ea2ea1e66900ebd5942d8a0f7076593966637c2d/install-manager.sh"
 request = urllib.request.Request(url, headers={"User-Agent": "TSF-Connect-Bootstrap"})
 with urllib.request.urlopen(request, timeout=30) as response:
     content = response.read(1024 * 1024 + 1)
