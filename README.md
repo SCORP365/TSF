@@ -1,6 +1,6 @@
-# TSF Connect — установка менеджера
+# TSF — установка менеджера компонентов проекта
 
-На VPS с Ubuntu 24.04 LTS amd64 выполните **одну команду от root**:
+Публичный bootstrap проекта TSF. Сейчас он устанавливает менеджер компонента TSF Connect. На VPS с Ubuntu 24.04 LTS amd64 выполните **одну команду от root**:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/SCORP365/TSF/a13abd0f05e465fa68fe9a805d1838e2fe641c8d/install.sh -o /root/tsf-connect-install.sh && bash /root/tsf-connect-install.sh
